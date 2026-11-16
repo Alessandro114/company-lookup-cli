@@ -87,7 +87,7 @@ company pizza
 | **[enrich-companies](https://www.npmjs.com/package/enrich-companies)** | Enrich a CSV file with company data |
 | **[enrich-companies (Python)](https://pypi.org/project/enrich-companies/)** | Same, but Python |
 | **[scala-mcp-server](https://www.npmjs.com/package/scala-mcp-server)** | MCP server for AI agents |
-| **[Score Company Lookup](https://chromewebstore.google.com/detail/score-company-lookup/)** | Chrome extension |
+| **[Score Company Lookup](https://chromewebstore.google.com/detail/kndiagbegncemmdbeaoibplcnoclkgbo)** | Chrome extension |
 | **[scala-score](https://pypi.org/project/scala-score/)** | Python SDK |
 | **[world-company-database](https://github.com/Alessandro114/world-company-database)** | Bulk dataset |
 
